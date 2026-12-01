@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#151918"/>
+  <path d="M80 164H1520M80 838H1520" stroke="#3b4240" stroke-width="2"/>
+  <rect x="80" y="80" width="52" height="52" rx="12" fill="#e05c43"/>
+  <text x="106" y="116" text-anchor="middle" font-family="Georgia" font-weight="bold" font-size="32" fill="#fff5e6">vi</text>
+  <text x="154" y="116" font-family="Bahnschrift" font-size="26" letter-spacing="3" fill="#f3efe6">TIẾNG VIỆT CHO ORCA</text>
+  <text x="1520" y="116" text-anchor="end" font-family="Bahnschrift" font-size="21" letter-spacing="2" fill="#a6b0a9">COMMUNITY LANGUAGE PACK</text>
+  <text x="80" y="370" font-family="Georgia" font-size="112" fill="#f3efe6">Orca,</text>
+  <text x="80" y="510" font-family="Georgia" font-size="112" fill="#f3efe6">bằng tiếng Việt.</text>
+  <rect x="84" y="563" width="82" height="6" rx="3" fill="#e05c43"/>
+  <text x="80" y="643" font-family="Bahnschrift" font-size="34" fill="#a6b0a9">Giao diện quen thuộc.</text>
+  <text x="80" y="695" font-family="Bahnschrift" font-size="34" fill="#a6b0a9">Ngôn ngữ của bạn.</text>
+  <rect x="1120" y="290" width="400" height="400" rx="86" fill="#e05c43"/>
+  <text x="1320" y="566" text-anchor="middle" font-family="Georgia" font-size="264" font-weight="bold" letter-spacing="-16" fill="#fff5e6">vi</text>
+  <text x="1320" y="751" text-anchor="middle" font-family="Bahnschrift" font-size="23" letter-spacing="4" fill="#a6b0a9">vi-VN</text>
+  <text x="80" y="908" font-family="Bahnschrift" font-size="24" letter-spacing="2" fill="#a6b0a9">CHAT  /  CÀI ĐẶT  /  GIT  /  SSH</text>
+  <text x="1520" y="908" text-anchor="end" font-family="Bahnschrift" font-size="24" fill="#f3efe6">Đỗ Hải Đăng</text>
+</svg>

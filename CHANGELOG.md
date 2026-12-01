@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 — 2026-12-01
+
+- Add a custom Vietnamese wordmark icon and a 1600 × 1000 marketplace cover.
+- Rewrite the listing description and README introduction with clear installation, coverage, and permissions information.
+- Keep the validated 1.3.0 translations unchanged.
+
 ## 1.3.0 — 2026-12-01
 
 - Update the translation baseline and minimum supported Orca version to 1.4.283.

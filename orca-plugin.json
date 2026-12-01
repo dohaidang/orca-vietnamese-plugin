@@ -3,10 +3,15 @@
   "execution": "data",
   "id": "vietnamese",
   "name": "Tiếng Việt cho Orca",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "license": "MIT",
   "repository": "https://github.com/dohaidang/orca-vietnamese-plugin",
-  "description": "Bản dịch tiếng Việt cho giao diện Orca 1.4.283.",
+  "description": "Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Orca, bằng tiếng Việt. Giao diện quen thuộc. Ngôn ngữ của bạn. Gói ngôn ngữ cộng đồng của Đỗ Hải Đăng."
+  },
   "author": {
     "name": "Đỗ Hải Đăng"
   },
