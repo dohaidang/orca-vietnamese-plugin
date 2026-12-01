@@ -1,0 +1,16 @@
+# Changelog
+
+## 1.3.0 — 2026-12-01
+
+- Update the translation baseline and minimum supported Orca version to 1.4.283.
+- Add translations for newly introduced chat, bot, automation, account, settings, and developer workflows.
+- Update changed source text and preserve current interpolation variables.
+- Correct account-switch restart behavior, agent-resume notifications, CLI version errors, and configurable worker-close delays.
+- Correct older Git and terminal terminology, damaged command examples, and single-brace template variables.
+- Remove strings now protected by Orca's security-copy policy and keys absent from the current reference inventory.
+- Add a reproducible validation script and source inventory for future maintenance.
+
+## 1.2.0 — 2026-11-11
+
+- Synchronize the language pack with Orca 1.4.255.
+- Include 18,005 accepted translation entries.
