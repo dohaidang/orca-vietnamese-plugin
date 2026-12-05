@@ -28534,7 +28534,7 @@
   "sourceControl": {
     "actionSaveFailed": "Không thể lưu hành động này. Hãy thử lưu lại trong Cài đặt.",
     "branchPicker": {
-      "agentWorking": "Một tác nhân đang làm việc trong không gian làm việc này. Chuyển nhánh sau khi hoàn thành hoặc đóng tab của nó nếu nó đã dừng.",
+      "agentWorking": "Một tác nhân đang làm việc. Hãy đợi hoàn tất để chuyển nhánh, hoặc đóng tab nếu tác nhân đã dừng.",
       "conflict": "Hoàn tất hoặc hủy bỏ {{operation}} trước khi chuyển nhánh.",
       "copy": "Sao chép tên chi nhánh",
       "create": "Tạo nhánh {{name}} từ {{branch}}",

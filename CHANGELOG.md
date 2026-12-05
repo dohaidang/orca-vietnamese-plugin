@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2 — 2026-12-05
+
+- Shorten the Vietnamese translation for the active-agent branch warning to satisfy Orca's catalog length limit.
+- Preserve the original guidance to wait for the agent or close its stopped tab before switching branches.
+
 ## 1.3.1 — 2026-12-01
 
 - Add a custom Vietnamese wordmark icon and a 1600 × 1000 marketplace cover.
