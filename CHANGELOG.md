@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — 2026-12-12
+
+- Update the translation baseline and minimum supported Orca version to 1.4.308.
+- Add Vietnamese text for MCP Apps, browser sign-in import, automatic account switching, bot connectors, project settings, workspace cleanup, WSL, SSH, and terminal updates.
+- Expand the validated inventory to 25,154 translation keys.
+- Add 2,670 current keys, remove 1,290 obsolete or protected keys, and refresh 883 changed source entries.
+- Preserve placeholders, commands, URLs, inline code, product names, and reviewed terminology across the refreshed catalog.
+
 ## 1.3.2 — 2026-12-05
 
 - Shorten the Vietnamese translation for the active-agent branch warning to satisfy Orca's catalog length limit.
