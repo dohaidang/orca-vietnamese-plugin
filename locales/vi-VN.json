@@ -2232,9 +2232,7 @@
           "copy": "Sao chép chú thích"
         },
         "CheckRunCopyButton": {
-          "copied": "Đã sao chép",
-          "empty": "Không có gì để sao chép",
-          "failed": "Không thể sao chép"
+          "empty": "Không có gì để sao chép"
         },
         "CheckRunDetailsPanel": {
           "00e1c1658a": "Đã hoàn thành",
@@ -12009,7 +12007,7 @@
           "addDescription": "Thêm một máy liên tục mà bạn có thể đăng nhập qua SSH.",
           "addHost": "Thêm máy chủ",
           "addTitle": "Thêm máy chủ SSH",
-          "allowRemoteCliControl": "Cho phép máy chủ này kiểm soát các tab trình duyệt Orca trong không gian làm việc của nó",
+          "allowRemoteCliControl": "Cho phép máy chủ điều khiển tab Orca",
           "allowRemoteCliControlHelp": "Bật theo mặc định cho máy chủ mới. Các tác nhân và lệnh orca trên máy chủ này có thể mở, đọc và sử dụng các tab trình duyệt Orca trên màn hình này, chỉ trong không gian làm việc của máy chủ này và chỉ khi nó được kết nối. Các tab nó điều khiển hiển thị tên của nó. Các terminal được khởi động trên máy chủ này bởi Orca cũ hơn cũng cần bật tính năng này để chạy các lệnh điều phối orca. Nó không thể đọc các tập tin, clipboard hoặc cookie của bạn.",
           "b2ab248ded": "Máy chủ nhảy",
           "bc9854a353": "Máy chủ của tôi",
@@ -19388,7 +19386,6 @@
     },
     "connector": {
       "actions": "Thao tác {{name}}",
-      "howToAsk": "Cách yêu cầu",
       "removeFrom": "Xóa khỏi {{place}}…",
       "titleSeparator": " · "
     },
@@ -21831,8 +21828,7 @@
       "searching": "Đang tìm kiếm…",
       "selected": "{{count}} đã chọn",
       "selectedHeading": "Đã chọn",
-      "showMore": "Hiển thị {{count}} thêm",
-      "you": "Bạn"
+      "showMore": "Hiển thị {{count}} thêm"
     },
     "workspaces": {
       "botHeader": "Bot",
@@ -22057,7 +22053,6 @@
     "grabToast": {
       "copiedElements_one": "Đã sao chép",
       "copiedElements_other": "Đã sao chép {{count}} phần tử",
-      "copyFailed": "Không thể sao chép",
       "cutElements_one": "Cắt",
       "cutElements_other": "Đã cắt {{count}} phần tử",
       "hoverReadFailed": "Không thể đọc phần tử đang được trỏ tới",

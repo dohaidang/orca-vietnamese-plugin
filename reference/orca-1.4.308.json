@@ -6686,16 +6686,8 @@
       "text": "Copy annotations",
       "lang": "en"
     },
-    "auto.components.editor.CheckRunCopyButton.copied": {
-      "text": "Copied",
-      "lang": "en"
-    },
     "auto.components.editor.CheckRunCopyButton.empty": {
       "text": "Nothing to copy",
-      "lang": "en"
-    },
-    "auto.components.editor.CheckRunCopyButton.failed": {
-      "text": "Couldn't copy",
       "lang": "en"
     },
     "auto.components.editor.CheckRunDetailsPanel.00e1c1658a": {
@@ -61518,10 +61510,6 @@
       "text": "{{name}} actions",
       "lang": "en"
     },
-    "bots.connector.howToAsk": {
-      "text": "How to ask",
-      "lang": "en"
-    },
     "bots.connector.removeFrom": {
       "text": "Remove from {{place}}…",
       "lang": "en"
@@ -69518,10 +69506,6 @@
       "text": "Show {{count}} more",
       "lang": "en"
     },
-    "bots.whoCanAsk.you": {
-      "text": "You",
-      "lang": "en"
-    },
     "bots.workspaces.botHeader": {
       "text": "Bot",
       "lang": "en"
@@ -70240,10 +70224,6 @@
     },
     "browser.grabToast.copiedElements_other": {
       "text": "Copied {{count}} elements",
-      "lang": "en"
-    },
-    "browser.grabToast.copyFailed": {
-      "text": "Couldn't copy",
       "lang": "en"
     },
     "browser.grabToast.cutElements_one": {

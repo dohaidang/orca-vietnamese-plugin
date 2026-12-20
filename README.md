@@ -23,7 +23,7 @@ In Orca, open **Settings → Plugins → Add plugin → From a Git URL** and ent
 
 Version 1.4.0 updates the language pack to the Orca 1.4.308 reference inventory, including MCP Apps, browser import, account switching, bots and connectors, native chat, project settings, workspace cleanup, source control, WSL, SSH, and terminal workflows. Commands, URLs, technical names, and interpolation variables are preserved.
 
-The inventory contains 25,154 translation keys. Compared with version 1.3.2, 2,670 keys were added, 1,290 obsolete or newly protected keys were removed, and 883 source entries were refreshed. Product names, commands, file paths, and other technical literals intentionally remain unchanged.
+The inventory contains 25,149 translation keys. Compared with version 1.3.2, 2,670 keys were added, 1,295 obsolete or newly protected keys were removed, and 883 source entries were refreshed. Product names, commands, file paths, and other technical literals intentionally remain unchanged.
 
 Coverage is measured against the official English catalog shipped with Orca 1.4.308 after applying Orca's current protected-string policy. Complete key coverage does not imply that every visible sentence in Orca is replaceable: protected security dialogs, extension content, and strings introduced in newer Orca versions can still use Orca's own text.
 

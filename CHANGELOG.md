@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1 — 2026-12-20
+
+- Shorten the Vietnamese SSH remote-control setting label to satisfy Orca's catalog length limit.
+- Preserve the setting's meaning while making the label easier to scan in the interface.
+- Remove five strings newly protected by Orca's security-copy policy.
+
 ## 1.4.0 — 2026-12-12
 
 - Update the translation baseline and minimum supported Orca version to 1.4.308.
