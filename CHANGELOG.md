@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-20
+
+- Update the translation baseline and minimum supported Orca version to 1.4.316.
+- Add Vietnamese text for Bot Folders, video notes, AI account management, agent CLI updates, threads, sidebar improvements, browser tools, source control, WSL, SSH, and terminal workflows.
+- Expand the validated inventory to 26,129 translation keys.
+- Add 1,473 current keys, remove 493 obsolete or protected keys, and refresh 501 changed source entries.
+- Preserve placeholders, commands, URLs, inline code, product names, and reviewed terminology across the refreshed catalog.
+
 ## 1.4.1 — 2026-12-20
 
 - Shorten the Vietnamese SSH remote-control setting label to satisfy Orca's catalog length limit.
