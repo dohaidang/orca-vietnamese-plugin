@@ -1,6 +1,6 @@
 {
-  "version": "1.4.316",
-  "method": "Official Orca English catalog bundled with v1.4.316. Protected plugin translation paths excluded using Orca 1.4.316 policy.",
+  "version": "1.4.321",
+  "method": "Official Orca English catalog bundled with v1.4.321. Protected plugin translation paths excluded using Orca 1.4.321 policy.",
   "entries": {
     "accounts.antigravity.adcAuth": {
       "text": "AGY_ADC_AUTH is set, so agy and chats use gcloud · unset it to use a Google account",
@@ -1674,14 +1674,6 @@
       "text": "Hide list",
       "lang": "en"
     },
-    "agentCliUpdate.invite": {
-      "text": "Auto-update agent CLIs?",
-      "lang": "en"
-    },
-    "agentCliUpdate.keep": {
-      "text": "Keep reminders",
-      "lang": "en"
-    },
     "agentCliUpdate.kiloProduct": {
       "text": "Kilo CLI",
       "lang": "en"
@@ -2491,7 +2483,7 @@
       "lang": "en"
     },
     "appRail.intro.declinedDescription": {
-      "text": "You can turn on App rail anytime in Settings › Experimental.",
+      "text": "You can turn on App rail anytime in Settings › Appearance.",
       "lang": "en"
     },
     "appRail.intro.declinedTitle": {
@@ -2547,7 +2539,7 @@
       "lang": "en"
     },
     "appRail.intro.keptDescription": {
-      "text": "You can change or turn them off anytime in Settings › Experimental.",
+      "text": "You can change or turn them off anytime in Settings.",
       "lang": "en"
     },
     "appRail.intro.keptTitle": {
@@ -3478,10 +3470,6 @@
       "text": "Open in browser",
       "lang": "en"
     },
-    "auto.components.GitHubItemDialog.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
-      "lang": "en"
-    },
     "auto.components.GitHubItemDialog.d00a0a7f8f": {
       "text": "Collapse All",
       "lang": "en"
@@ -3946,10 +3934,6 @@
       "text": "File",
       "lang": "en"
     },
-    "auto.components.GitLabItemDialog.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
-      "lang": "en"
-    },
     "auto.components.GitLabItemDialog.d600c2619a": {
       "text": "Loading log",
       "lang": "en"
@@ -4092,10 +4076,6 @@
     },
     "auto.components.JiraIssueWorkspace.c4889a47e4": {
       "text": "No description provided.",
-      "lang": "en"
-    },
-    "auto.components.JiraIssueWorkspace.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
       "lang": "en"
     },
     "auto.components.JiraIssueWorkspace.ea21952aa3": {
@@ -4528,10 +4508,6 @@
     },
     "auto.components.LinearItemDrawer.ceeb8c6153": {
       "text": "Clear",
-      "lang": "en"
-    },
-    "auto.components.LinearItemDrawer.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
       "lang": "en"
     },
     "auto.components.LinearItemDrawer.d369841269": {
@@ -5700,10 +5676,6 @@
     },
     "auto.components.PullRequestPage.closePullRequestFailed": {
       "text": "Failed to close pull request",
-      "lang": "en"
-    },
-    "auto.components.PullRequestPage.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
       "lang": "en"
     },
     "auto.components.PullRequestPage.d10b6d5209": {
@@ -9286,20 +9258,12 @@
       "text": "Pick a supported schedule before saving.",
       "lang": "en"
     },
-    "auto.components.automations.AutomationsPage.690b94da54": {
-      "text": "We'll skip this confirmation next time.",
-      "lang": "en"
-    },
     "auto.components.automations.AutomationsPage.77c2778945": {
       "text": "Automations",
       "lang": "en"
     },
     "auto.components.automations.AutomationsPage.77c518a34b": {
       "text": "External automation paused.",
-      "lang": "en"
-    },
-    "auto.components.automations.AutomationsPage.8a3226f172": {
-      "text": "Open Settings",
       "lang": "en"
     },
     "auto.components.automations.AutomationsPage.a1bdb57008": {
@@ -9316,10 +9280,6 @@
     },
     "auto.components.automations.AutomationsPage.d207ab4c25": {
       "text": "Start from a template",
-      "lang": "en"
-    },
-    "auto.components.automations.AutomationsPage.d2a01b0b6f": {
-      "text": "You can change this in Settings.",
       "lang": "en"
     },
     "auto.components.automations.AutomationsPage.e1bf9b1512": {
@@ -11964,10 +11924,6 @@
     },
     "auto.components.diff.comments.DiffCommentPopover.c845170b3b": {
       "text": "Lines {{value0}}-{{value1}}",
-      "lang": "en"
-    },
-    "auto.components.diff.comments.DiffCommentPopover.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
       "lang": "en"
     },
     "auto.components.diff.comments.DiffCommentPopover.e05063cfc1": {
@@ -16854,10 +16810,6 @@
       "text": "Save",
       "lang": "en"
     },
-    "auto.components.github.project.slug.dialog.Comments.commentTooLarge": {
-      "text": "Comment is too large to submit safely.",
-      "lang": "en"
-    },
     "auto.components.github.project.slug.dialog.Comments.editCommentLabel": {
       "text": "Edit comment",
       "lang": "en"
@@ -17518,10 +17470,6 @@
       "text": "Use address",
       "lang": "en"
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.cliBadge": {
-      "text": "CLI",
-      "lang": "en"
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.cliBody": {
       "text": "Created from the command line on this computer. Revoke it if you did not run <code>orca pair</code>.",
       "lang": "en"
@@ -17542,10 +17490,6 @@
       "text": "Dismiss",
       "lang": "en"
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.localBadge": {
-      "text": "This computer",
-      "lang": "en"
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.manage": {
       "text": "Manage",
       "lang": "en"
@@ -17558,16 +17502,8 @@
       "text": "{{deviceName}} connected on your local network.",
       "lang": "en"
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.pairedLoopbackBody": {
-      "text": "{{deviceName}} connected from this computer. Revoke access if you did not expect this.",
-      "lang": "en"
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.pairedMobileTitle": {
-      "text": "Phone paired",
-      "lang": "en"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.pairedPublicBody": {
-      "text": "{{deviceName}} connected from an external network. Revoke access if you did not expect this.",
+      "text": "Phone connected",
       "lang": "en"
     },
     "auto.components.mobile.DesktopPairingNotificationToast.pairedRelayBody": {
@@ -17582,24 +17518,12 @@
       "text": "{{deviceName}} connected over Tailnet.",
       "lang": "en"
     },
-    "auto.components.mobile.DesktopPairingNotificationToast.publicBadge": {
-      "text": "External network",
-      "lang": "en"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.relayBadge": {
-      "text": "Relay",
-      "lang": "en"
-    },
     "auto.components.mobile.DesktopPairingNotificationToast.revoke": {
       "text": "Revoke",
       "lang": "en"
     },
     "auto.components.mobile.DesktopPairingNotificationToast.revokeError": {
       "text": "Could not revoke access. Open Settings to review connected devices.",
-      "lang": "en"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.revokedDeviceBody": {
-      "text": "{{deviceName}} has been disconnected and can no longer connect.",
       "lang": "en"
     },
     "auto.components.mobile.DesktopPairingNotificationToast.revokedOfferBody": {
@@ -17612,10 +17536,6 @@
     },
     "auto.components.mobile.DesktopPairingNotificationToast.revoking": {
       "text": "Revoking…",
-      "lang": "en"
-    },
-    "auto.components.mobile.DesktopPairingNotificationToast.tailnetBadge": {
-      "text": "Tailnet",
       "lang": "en"
     },
     "auto.components.mobile.MobileHero.010dddcf27": {
@@ -17647,7 +17567,7 @@
       "lang": "en"
     },
     "auto.components.mobile.MobileHero.34f878d04f": {
-      "text": "Revoke {{value0}}",
+      "text": "Remove {{value0}}",
       "lang": "en"
     },
     "auto.components.mobile.MobileHero.3960f5c339": {
@@ -17751,7 +17671,7 @@
       "lang": "en"
     },
     "auto.components.mobile.MobileHero.f9cbf4bb53": {
-      "text": "Revoke device",
+      "text": "Remove phone",
       "lang": "en"
     },
     "auto.components.mobile.MobileHero.ff48d9d520": {
@@ -17802,20 +17722,12 @@
       "text": "Sign in to create a Relay pairing code",
       "lang": "en"
     },
-    "auto.components.mobile.MobilePage.255372e6e8": {
-      "text": "Device revoked",
-      "lang": "en"
-    },
     "auto.components.mobile.MobilePage.3c1f7168bb": {
       "text": "Pairing code copied",
       "lang": "en"
     },
     "auto.components.mobile.MobilePage.4c8bd11c1a": {
       "text": "Failed to generate pairing code",
-      "lang": "en"
-    },
-    "auto.components.mobile.MobilePage.4e1eb5d55c": {
-      "text": "Failed to revoke device",
       "lang": "en"
     },
     "auto.components.mobile.MobilePage.6a66e38943": {
@@ -24879,7 +24791,7 @@
       "lang": "en"
     },
     "auto.components.settings.AccountsPane.37b4b4a3f7": {
-      "text": "auth=…; __Host-console_session=…",
+      "text": "__Host-console_session=…",
       "lang": "en"
     },
     "auto.components.settings.AccountsPane.3a30aaf526": {
@@ -25163,7 +25075,7 @@
       "lang": "en"
     },
     "auto.components.settings.AccountsPane.d5267cce63": {
-      "text": "). The auth cookie still covers workspace discovery; auth alone is not enough for usage. OpenCode Go auth is web-based and shared across Windows and WSL terminals.",
+      "text": "). The older auth cookie alone is not enough. OpenCode Go auth is web-based and shared across Windows and WSL terminals.",
       "lang": "en"
     },
     "auto.components.settings.AccountsPane.d676c41fc6": {
@@ -27799,11 +27711,11 @@
       "lang": "en"
     },
     "auto.components.settings.ExperimentalPane.nativeChat.resumeCopy": {
-      "text": "Resume chats that were working when Orca quit or updated.",
+      "text": "Continue interrupted chats when Orca restarts. After this computer reboots, also reopen supported terminal agents and ask those that were working to continue.",
       "lang": "en"
     },
     "auto.components.settings.ExperimentalPane.nativeChat.resumeTitle": {
-      "text": "Resume running chats on restart",
+      "text": "Resume running agents on restart",
       "lang": "en"
     },
     "auto.components.settings.ExperimentalPane.nativeChat.resumeToggleLabel": {
@@ -29079,19 +28991,15 @@
       "lang": "en"
     },
     "auto.components.settings.MobilePane.1592afcc7a": {
-      "text": "No devices paired yet. Scan the QR code with the Orca mobile app.",
+      "text": "No phones paired yet. Scan the QR code with the Orca mobile app.",
       "lang": "en"
     },
     "auto.components.settings.MobilePane.1b1b70279a": {
-      "text": "No devices paired yet.",
+      "text": "No phones paired yet.",
       "lang": "en"
     },
     "auto.components.settings.MobilePane.254a6d09e4": {
       "text": "Paired",
-      "lang": "en"
-    },
-    "auto.components.settings.MobilePane.2e3dd0bc29": {
-      "text": "Device revoked",
       "lang": "en"
     },
     "auto.components.settings.MobilePane.310924ad2c": {
@@ -29099,7 +29007,7 @@
       "lang": "en"
     },
     "auto.components.settings.MobilePane.3939fd062c": {
-      "text": "Revoking a device disconnects it immediately.",
+      "text": "Removing a phone disconnects it immediately.",
       "lang": "en"
     },
     "auto.components.settings.MobilePane.5e2c7a1f84": {
@@ -29107,7 +29015,7 @@
       "lang": "en"
     },
     "auto.components.settings.MobilePane.5f539ff331": {
-      "text": "Paired devices",
+      "text": "Paired phones",
       "lang": "en"
     },
     "auto.components.settings.MobilePane.6436e56546": {
@@ -29116,10 +29024,6 @@
     },
     "auto.components.settings.MobilePane.711231348f": {
       "text": "Failed to copy pairing code",
-      "lang": "en"
-    },
-    "auto.components.settings.MobilePane.870e1b5ca5": {
-      "text": "Failed to revoke device",
       "lang": "en"
     },
     "auto.components.settings.MobilePane.aa1263e881": {
@@ -44171,7 +44075,7 @@
       "lang": "en"
     },
     "auto.components.settings.token.source.control.integration.cards.7bd345e3f6": {
-      "text": "only when Orca cannot derive the API base URL from the git remote.",
+      "text": "for self-hosted Azure DevOps Server or when Orca cannot derive the API base URL from the git remote.",
       "lang": "en"
     },
     "auto.components.settings.token.source.control.integration.cards.b8a10b07c1": {
@@ -60902,30 +60806,6 @@
       "text": "Workspace",
       "lang": "en"
     },
-    "bots.agentSwitch.action": {
-      "text": "Switch to {{agent}}",
-      "lang": "en"
-    },
-    "bots.agentSwitch.description": {
-      "text": "{{name}}'s Home Chat starts fresh on {{agent}}. The current conversation stays in history.",
-      "lang": "en"
-    },
-    "bots.agentSwitch.kept": {
-      "text": "Kept: soul, memory, automations, connectors",
-      "lang": "en"
-    },
-    "bots.agentSwitch.notKept": {
-      "text": "Not kept: the current conversation",
-      "lang": "en"
-    },
-    "bots.agentSwitch.threads": {
-      "text": "Slack threads with an existing Orca chat keep that chat's agent",
-      "lang": "en"
-    },
-    "bots.agentSwitch.title": {
-      "text": "Switch {{name}} to {{agent}}?",
-      "lang": "en"
-    },
     "bots.apps.accessNotAllowed": {
       "text": "Access wasn’t allowed.",
       "lang": "en"
@@ -63287,7 +63167,7 @@
       "lang": "en"
     },
     "bots.failures.groupReplierNotMember": {
-      "text": "Choose a current room member in Room replies.",
+      "text": "Choose a room member under Replies: first.",
       "lang": "en"
     },
     "bots.failures.groupRequestUnverifiable": {
@@ -65171,7 +65051,7 @@
       "lang": "en"
     },
     "bots.homeAgentSwitch.body": {
-      "text": "This chat, new chats, and automations will use {{agent}}. Other chats and Slack threads won't change.",
+      "text": "Home Chat, new chats, and automations will use {{agent}}. Other chats and Slack threads won't change.",
       "lang": "en"
     },
     "bots.homeAgentSwitch.title": {
@@ -66458,10 +66338,6 @@
       "text": "Item {{index}} of {{total}}: {{title}}",
       "lang": "en"
     },
-    "bots.items.view.subWhere": {
-      "text": "Item {{number}} · {{chat}}",
-      "lang": "en"
-    },
     "bots.items.wait.confirm": {
       "text": "Set Waiting",
       "lang": "en"
@@ -67480,14 +67356,6 @@
     },
     "bots.page.serverReconnect": {
       "text": "Reconnect",
-      "lang": "en"
-    },
-    "bots.page.serverReconnectingBody": {
-      "text": "The connection to the server dropped. Orca is retrying automatically.",
-      "lang": "en"
-    },
-    "bots.page.serverReconnectingTitle": {
-      "text": "Reconnecting to {{host}}",
       "lang": "en"
     },
     "bots.palette.chip": {
@@ -70310,18 +70178,6 @@
       "text": "{{count}} new",
       "lang": "en"
     },
-    "bots.upNext.newSuggestions": {
-      "text": "{{count}} new suggestions · click to see",
-      "lang": "en"
-    },
-    "bots.upNext.newSuggestions_one": {
-      "text": "{{count}} new suggestion · click to see",
-      "lang": "en"
-    },
-    "bots.upNext.newSuggestions_other": {
-      "text": "{{count}} new suggestions · click to see",
-      "lang": "en"
-    },
     "bots.upNext.start": {
       "text": "Start",
       "lang": "en"
@@ -71268,18 +71124,6 @@
     },
     "bots.workspaces.madeBy": {
       "text": "Made by {{name}}",
-      "lang": "en"
-    },
-    "bots.workspaces.moreAgents": {
-      "text": "{{count}} more agents",
-      "lang": "en"
-    },
-    "bots.workspaces.moreAgents_one": {
-      "text": "{{count}} more agent",
-      "lang": "en"
-    },
-    "bots.workspaces.moreAgents_other": {
-      "text": "{{count}} more agents",
       "lang": "en"
     },
     "bots.workspaces.moveToProject": {
@@ -83791,7 +83635,7 @@
       "lang": "en"
     },
     "components.settings.voice.cleanup.noAgent": {
-      "text": "No agent can run AI cleanup. Pick one below.",
+      "text": "Choose an available agent below.",
       "lang": "en"
     },
     "components.settings.voice.cleanup.saveFailed": {
@@ -94938,14 +94782,6 @@
       "text": "Slack question cards for Bots",
       "lang": "en"
     },
-    "settings.experimental.threadsView.description": {
-      "text": "Show agent conversations across workspaces in the sidebar.",
-      "lang": "en"
-    },
-    "settings.experimental.threadsView.title": {
-      "text": "Threads view",
-      "lang": "en"
-    },
     "settings.followSymlinkedDirectories": {
       "text": "Follow symlinked directories",
       "lang": "en"
@@ -96084,10 +95920,6 @@
     },
     "settings.mcpServers.stale": {
       "text": "This server changed elsewhere. Showing it as it is now.",
-      "lang": "en"
-    },
-    "settings.mcpServers.status.notChecked": {
-      "text": "Not checked yet",
       "lang": "en"
     },
     "settings.mcpServers.status.ready": {
@@ -98671,7 +98503,7 @@
       "lang": "en"
     },
     "sidebar.revealCurrent.botsOff": {
-      "text": "Bots are turned off, so this bot isn’t listed",
+      "text": "Bots aren’t shown in the sidebar, so this bot isn’t listed",
       "lang": "en"
     },
     "sidebar.revealCurrent.fullPageView": {
@@ -99438,128 +99270,24 @@
       "text": "Config default",
       "lang": "en"
     },
-    "sourceControl.multiRepo.allRepos": {
-      "text": "All repos",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.batchCommit": {
-      "text": "Commit ({{count}})",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.batchCommitted": {
-      "text": "Committed {{summary}}",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.batchPushPr": {
-      "text": "Push & PR ({{count}})",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.batchPushed": {
-      "text": "Pushed {{repos}}",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.changedDraft": {
-      "text": "The files or branches changed. Review the selection before committing.",
-      "lang": "en"
-    },
     "sourceControl.multiRepo.clean": {
       "text": "Working tree clean",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.commit": {
-      "text": "Commit",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.commitPlaceholder": {
-      "text": "Commit message",
       "lang": "en"
     },
     "sourceControl.multiRepo.createWorkspace": {
       "text": "Create workspace",
       "lang": "en"
     },
-    "sourceControl.multiRepo.detached": {
-      "text": "Check out a branch before committing or pushing.",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.detachedHead": {
-      "text": "Detached HEAD",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.emptyDiff": {
-      "text": "No textual diff available",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.excluded": {
-      "text": "Excluded",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.hasConflicts": {
-      "text": "Resolve merge conflicts before committing or pushing.",
-      "lang": "en"
-    },
     "sourceControl.multiRepo.heading": {
       "text": "Workspace repositories ({{count}})",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.includeAll": {
-      "text": "Include all",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.includeFile": {
-      "text": "Include {{path}} in commit",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.includeRepo": {
-      "text": "Include {{name}} in batch",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.includedSummary": {
-      "text": "{{included}} of {{total}} repos included",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.loadingDiff": {
-      "text": "Loading diff...",
       "lang": "en"
     },
     "sourceControl.multiRepo.loadingOverview": {
       "text": "Checking repositories…",
       "lang": "en"
     },
-    "sourceControl.multiRepo.missingCheckout": {
-      "text": "Restore the original checkout at {{path}}, then refresh.",
-      "lang": "en"
-    },
     "sourceControl.multiRepo.missingMember": {
       "text": "{{name}} is unavailable",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.mixedBranches": {
-      "text": "Branches differ. Select one repository or align the branches to continue.",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.noPr": {
-      "text": "No PR",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.otherReposUnreadable": {
-      "text": "This Task Folder's other repositories couldn't be read: {{reason}}",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.prCountSummary": {
-      "text": "{{open}}/{{total}} PRs",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.prPopoverTitle": {
-      "text": "Pull requests",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.prRefreshFailed": {
-      "text": "Could not refresh pull request status.",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.prSummaryTooltip": {
-      "text": "Pull requests across repositories",
       "lang": "en"
     },
     "sourceControl.multiRepo.projectHint": {
@@ -99570,68 +99298,12 @@
       "text": "Original checkouts",
       "lang": "en"
     },
-    "sourceControl.multiRepo.pushPr": {
-      "text": "Push & PR",
-      "lang": "en"
-    },
     "sourceControl.multiRepo.refresh": {
       "text": "Refresh repositories",
       "lang": "en"
     },
-    "sourceControl.multiRepo.refreshPrs": {
-      "text": "Refresh pull requests",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.retryDiff": {
-      "text": "Retry diff",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.reviewed": {
-      "text": "Confirm selection",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.selectedCount_one": {
-      "text": "1 file selected",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.selectedCount_other": {
-      "text": "{{count}} files selected",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.stagedCount": {
-      "text": "{{count}} staged only",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.stagedCount_one": {
-      "text": "{{count}} staged only",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.stagedCount_other": {
-      "text": "{{count}} staged only",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.statusReadFailed": {
-      "text": "Couldn't read this Task Folder's repositories. Commit and push are off until a refresh succeeds.",
-      "lang": "en"
-    },
     "sourceControl.multiRepo.unavailable": {
       "text": "Unavailable",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.unavailableDiff": {
-      "text": "File or checkout unavailable. Restore it or refresh the repository list.",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.unavailableWarning": {
-      "text": "Refresh or exclude unavailable repositories to continue.",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.updateHost": {
-      "text": "Update Orca on {{host}} (and on the computer it's reached through) to see all of this Task Folder's repositories here",
-      "lang": "en"
-    },
-    "sourceControl.multiRepo.upgradeActions": {
-      "text": "Update Orca on the host to commit and push safely.",
       "lang": "en"
     },
     "sourceControl.projectSecrets.attentionTitle": {
@@ -101698,10 +101370,6 @@
       "text": "New thread in…",
       "lang": "en"
     },
-    "threads.markDone": {
-      "text": "Mark as done",
-      "lang": "en"
-    },
     "threads.missing": {
       "text": "This conversation is unavailable in Session History.",
       "lang": "en"
@@ -103543,7 +103211,7 @@
       "lang": "en"
     },
     "wslDriveUnc.offline.projectSplit": {
-      "text": "This project also holds a repository that isn’t on a Windows drive, so Orca can’t open it at {{drivePath}}. You can remove it from Orca. Your files stay where they are.",
+      "text": "This project also holds another repository Orca can’t open at {{drivePath}} together with it. You can remove the project from Orca. Your files stay where they are.",
       "lang": "en"
     },
     "wslDriveUnc.offline.wslWorktrees": {
@@ -104516,6 +104184,798 @@
     },
     "wslRuntimeRetired.pinnedBody": {
       "text": "Orca doesn't run projects stored on Windows drives in WSL anymore, so this project's Git, terminals and agents run on Windows. To run agents in {{distro}} too, add the folder to {{distro}} as well.",
+      "lang": "en"
+    },
+    "sidebar.revealCurrent.projectsHidden": {
+      "text": "Show Projects to reveal this workspace",
+      "lang": "en"
+    },
+    "settings.sidebarSections.title": {
+      "text": "Sidebar sections",
+      "lang": "en"
+    },
+    "settings.sidebarSections.hide": {
+      "text": "Hide this section",
+      "lang": "en"
+    },
+    "settings.sidebarSections.customize": {
+      "text": "Customize sidebar",
+      "lang": "en"
+    },
+    "settings.sidebarSections.open": {
+      "text": "Sidebar settings",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.title": {
+      "text": "Make the sidebar yours",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.body": {
+      "text": "Show only the sections you use: Projects, Bots, or the new Threads view.",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.notNow": {
+      "text": "Not now",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.preview": {
+      "text": "Try it",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.previewTitle": {
+      "text": "Choose your sections",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.previewBody": {
+      "text": "The sidebar updates as you switch. Go back to undo your changes.",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.failed": {
+      "text": "Could not save sidebar settings. Try again.",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.laterTitle": {
+      "text": "Sidebar left as it was",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.laterDescription": {
+      "text": "You can show or hide sections anytime in Settings › Appearance.",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.keptTitle": {
+      "text": "Sidebar sections saved",
+      "lang": "en"
+    },
+    "settings.sidebarSections.intro.keptDescription": {
+      "text": "You can change them anytime in Settings › Appearance.",
+      "lang": "en"
+    },
+    "settings.sidebarSections.description": {
+      "text": "Keep at least one section visible.",
+      "lang": "en"
+    },
+    "settings.sidebarSections.botsUnavailable": {
+      "text": "Bots are turned off.",
+      "lang": "en"
+    },
+    "settings.appearance.statusBar.mistralVibeToggleDescription": {
+      "text": "Monthly budget from the Vibe CLI.",
+      "lang": "en"
+    },
+    "settings.browser.passwords.importBlockedByTeam": {
+      "text": "Password import is turned off by your team.",
+      "lang": "en"
+    },
+    "settings.general.confirmations.phone": {
+      "text": "Removing a phone",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.daemonsUnverified": {
+      "text": "Could not verify which terminal daemons are running.",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.daemonStopUnconfirmed": {
+      "text": "Could not confirm that the terminal background process stopped.",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.daemonReplaced": {
+      "text": "A different terminal daemon started. Review the uninstall plan again.",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.retiredMacServiceStopUnconfirmed": {
+      "text": "Could not confirm that the retired macOS terminal service stopped.",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.daemonStillRunning": {
+      "text": "The terminal background process is still running.",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.macServicePidUnverified": {
+      "text": "Could not verify the macOS terminal service PID",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.macServicesTooMany": {
+      "text": "Too many macOS terminal services to recover safely",
+      "lang": "en"
+    },
+    "settings.uninstall.detail.macServiceReleaseFailed": {
+      "text": "Could not release the macOS terminal service.",
+      "lang": "en"
+    },
+    "settings.integrations.azureDevOps.selfHostedBaseUrlHint": {
+      "text": "For self-hosted Azure DevOps Server, also set ORCA_AZURE_DEVOPS_API_BASE_URL.",
+      "lang": "en"
+    },
+    "settings.experimental.bunAotRuntime.dialog.pausedTitle": {
+      "text": "Bun AOT runtime paused",
+      "lang": "en"
+    },
+    "settings.experimental.bunAotRuntime.bundledCopy": {
+      "text": "Run background helpers on the bundled native Bun AOT runtime for faster startup and lower memory use. Restart to apply. Turn off to switch back to Electron.",
+      "lang": "en"
+    },
+    "settings.experimental.bunAotRuntime.killSwitched": {
+      "text": "Temporarily paused by a remote safety policy. Orca will use the standard Electron runtime.",
+      "lang": "en"
+    },
+    "settings.experimental.bunAotRuntime.disabledAfterFailure": {
+      "text": "Automatically paused for this version after a helper startup failure. Toggle on to retry.",
+      "lang": "en"
+    },
+    "settings.experimental.bunAotRuntime.stayOnStandard": {
+      "text": "Stay on standard runtime",
+      "lang": "en"
+    },
+    "auto.lib.rateLimits.errors.copilotCachedGhSignedOut": {
+      "text": "Showing Copilot CLI's cached usage. Sign in with `gh auth login` to refresh.",
+      "lang": "en"
+    },
+    "auto.lib.rateLimits.errors.copilotCachedGhMissing": {
+      "text": "Showing Copilot CLI's cached usage. Install GitHub CLI and sign in to refresh.",
+      "lang": "en"
+    },
+    "auto.lib.rateLimits.errors.copilotCachedGhMismatch": {
+      "text": "Showing Copilot CLI's cached usage for @{{copilotLogin}}. GitHub CLI is signed in as @{{ghLogin}}.",
+      "lang": "en"
+    },
+    "auto.lib.rateLimits.errors.copilotCachedRefreshFailed": {
+      "text": "GitHub CLI could not refresh Copilot CLI's cached usage.",
+      "lang": "en"
+    },
+    "auto.lib.rateLimits.errors.copilotCachedWslGhSetup": {
+      "text": "Showing Copilot CLI's cached usage from WSL ({{distro}}). Sign in the Windows GitHub CLI as @{{login}} to refresh.",
+      "lang": "en"
+    },
+    "auto.components.worktree.creation.WorktreeCreationPanel.openInTerminal": {
+      "text": "Opening {{agent}} in Terminal",
+      "lang": "en"
+    },
+    "auto.components.worktree.creation.WorktreeCreationPanel.queueInChat": {
+      "text": "Queue messages while you wait.",
+      "lang": "en"
+    },
+    "auto.components.worktree.creation.WorktreeCreationPanel.switchToChat": {
+      "text": "Switch to Chat",
+      "lang": "en"
+    },
+    "auto.components.status.bar.StatusBar.mistralVibeUsageMenu": {
+      "text": "Mistral Vibe Usage",
+      "lang": "en"
+    },
+    "auto.components.status.bar.tooltip.copilot.cached.label": {
+      "text": "Cached usage",
+      "lang": "en"
+    },
+    "auto.components.status.bar.tooltip.mistralVibe.refresh.label": {
+      "text": "Run Vibe to refresh",
+      "lang": "en"
+    },
+    "auto.components.status.bar.tooltip.mistralVibe.refresh.message": {
+      "text": "Run vibe in a terminal on the computer running Orca and wait for it to start, then retry usage.",
+      "lang": "en"
+    },
+    "auto.components.settings.MobileSettingsPane.signInOutro": {
+      "text": ", then sign in or pair below.",
+      "lang": "en"
+    },
+    "auto.components.settings.MobileSettingsPane.accountAccessNote": {
+      "text": "Phones signed in to your account can open this computer.",
+      "lang": "en"
+    },
+    "auto.components.settings.appearance.search.mistralVibeUsage": {
+      "text": "Mistral Vibe usage",
+      "lang": "en"
+    },
+    "auto.components.settings.appearance.search.mistralVibeUsageDescription": {
+      "text": "Show the Mistral Vibe monthly budget in the status bar.",
+      "lang": "en"
+    },
+    "auto.components.settings.appearance.search.mistral": {
+      "text": "mistral",
+      "lang": "en"
+    },
+    "auto.components.settings.appearance.search.vibe": {
+      "text": "vibe",
+      "lang": "en"
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.accountPhoneBody": {
+      "text": "{{deviceName}} connected using your Orca account.",
+      "lang": "en"
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.cliManageBody": {
+      "text": "Created from the command line on this computer. If you did not run <code>orca pair</code>, choose Manage.",
+      "lang": "en"
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.loopbackManageBody": {
+      "text": "{{deviceName}} connected from this computer. If you did not expect this, choose Manage.",
+      "lang": "en"
+    },
+    "auto.components.mobile.DesktopPairingNotificationToast.publicManageBody": {
+      "text": "{{deviceName}} connected from an external network. If you did not expect this, choose Manage.",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.title": {
+      "text": "Remove {{deviceName}}?",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.description": {
+      "text": "It will be signed out of Orca and can’t open your computers anymore.",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.remove": {
+      "text": "Remove",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.removedHere": {
+      "text": "Removed from this computer",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.stillSignedIn": {
+      "text": "Orca couldn’t sign the phone out yet, so it can still open your other computers. Orca will keep trying.",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.pairedDescription": {
+      "text": "It can’t connect until you pair it again.",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.removed": {
+      "text": "Phone removed",
+      "lang": "en"
+    },
+    "auto.components.mobile.phoneRemoval.notRemoved": {
+      "text": "Couldn’t remove the phone",
+      "lang": "en"
+    },
+    "components.native-chat.notices.dshSandboxKept": {
+      "text": "This chat was saved with the DeepSeek Harness sandbox on, so commands and file changes start in the sandbox. With Full access, Orca automatically approves requests to run outside it. To work without the sandbox, start a new chat.",
+      "lang": "en"
+    },
+    "components.native-chat.resumeInNewChat.workerTaskOpen": {
+      "text": "This terminal still has an open worker task. Try again after that task ends.",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.label": {
+      "text": "Goal",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.statusLabel": {
+      "text": "Status",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.objectiveLabel": {
+      "text": "Goal",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.usageLabel": {
+      "text": "Usage",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.tokenUsage": {
+      "text": "{{used}} / {{budget}} tokens",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.active": {
+      "text": "active",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.continuation": {
+      "text": "continuing",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.paused": {
+      "text": "paused",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.resumed": {
+      "text": "resumed",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.cleared": {
+      "text": "cleared",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.budgetLimited": {
+      "text": "budget reached",
+      "lang": "en"
+    },
+    "components.native-chat.piGoal.status.complete": {
+      "text": "achieved",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.systemPrompt": {
+      "text": "System prompt",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.systemTools": {
+      "text": "System tools",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.deferredSystemTools": {
+      "text": "System tools (deferred)",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.mcpTools": {
+      "text": "MCP tools",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.deferredMcpTools": {
+      "text": "MCP tools (deferred)",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.mcpInstructions": {
+      "text": "MCP instructions",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.customAgents": {
+      "text": "Custom agents",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.memoryFiles": {
+      "text": "Memory files",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.skills": {
+      "text": "Skills",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.messages": {
+      "text": "Messages",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.autocompactBuffer": {
+      "text": "Autocompact buffer",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.compactBuffer": {
+      "text": "Compact buffer",
+      "lang": "en"
+    },
+    "components.native-chat.contextUsage.categories.freeSpace": {
+      "text": "Free space",
+      "lang": "en"
+    },
+    "components.native-chat.notes.copyToRecover": {
+      "text": "Copy notes, paste them somewhere safe, then Discard to close.",
+      "lang": "en"
+    },
+    "components.native-chat.groupMember.sendInRoom": {
+      "text": "Send messages in the group chat.",
+      "lang": "en"
+    },
+    "components.tab.bar.chatTab.newChat": {
+      "text": "New Chat",
+      "lang": "en"
+    },
+    "components.workspace.cleanup.candidateRow.wslStoppedBlocker": {
+      "text": "WSL distro unavailable",
+      "lang": "en"
+    },
+    "components.workspace.cleanup.row.wslStopped": {
+      "text": "Can't check its Git state while its WSL distro is unavailable.",
+      "lang": "en"
+    },
+    "components.terminalPane.draftRestored": {
+      "text": "Unsent draft restored in chat",
+      "lang": "en"
+    },
+    "components.terminalPane.draftChanged": {
+      "text": "The pane or draft changed. Reopen the menu to try again.",
+      "lang": "en"
+    },
+    "components.terminalPane.restoreDraft": {
+      "text": "Restore Previous Chat Draft",
+      "lang": "en"
+    },
+    "components.terminalPane.draftCopied": {
+      "text": "Copied draft text and any file references",
+      "lang": "en"
+    },
+    "components.terminalPane.draftCopyFailed": {
+      "text": "Couldn't copy the draft",
+      "lang": "en"
+    },
+    "components.terminalPane.copyPreviousDraft": {
+      "text": "Copy Previous Chat Draft",
+      "lang": "en"
+    },
+    "components.settings.voice.cleanup.defaultUnavailable": {
+      "text": "The default agent is unavailable. Your selection is unchanged.",
+      "lang": "en"
+    },
+    "components.settings.voice.cleanup.missingCommand": {
+      "text": "Enter a custom command or choose another agent.",
+      "lang": "en"
+    },
+    "checksPanel.summaryOnly.viewOnProvider": {
+      "text": "Detailed checks and comments are available on {{provider}}.",
+      "lang": "en"
+    },
+    "newWorkspace.memberOnOtherFilesystem": {
+      "text": "“{{member}}” is on {{memberPlace}}, but this workspace’s folder is on {{rootPlace}}, where its checkout would not work. Choose a workspace folder on {{memberPlace}} in this project’s settings, or leave “{{member}}” out, then try again.",
+      "lang": "en"
+    },
+    "sourceControl.createReviewFailure.authRequiredAzureDevOps": {
+      "text": "Azure DevOps is not authenticated. Next step: set ORCA_AZURE_DEVOPS_TOKEN in this environment (and ORCA_AZURE_DEVOPS_API_BASE_URL for self-hosted servers).",
+      "lang": "en"
+    },
+    "sourceControl.createReviewFailure.signInHintAzureDevOps": {
+      "text": "Set ORCA_AZURE_DEVOPS_TOKEN (and ORCA_AZURE_DEVOPS_API_BASE_URL for self-hosted servers)",
+      "lang": "en"
+    },
+    "sourceControl.textGeneration.savedDraftRepo": {
+      "text": "Saved the earlier draft for this repository.",
+      "lang": "en"
+    },
+    "sourceControl.textGeneration.savedDraftGlobal": {
+      "text": "Saved the earlier draft as the global default.",
+      "lang": "en"
+    },
+    "sourceControl.multiRepo.selectRepo": {
+      "text": "Select repository",
+      "lang": "en"
+    },
+    "sourceControl.multiRepo.repoNotLoaded": {
+      "text": "This repository’s checkout isn’t loaded in Orca yet.",
+      "lang": "en"
+    },
+    "terminal.paneMove.pending": {
+      "text": "Moving pane… Input is paused.",
+      "lang": "en"
+    },
+    "terminal.paneMove.toTabFailed": {
+      "text": "Couldn't move the pane into this tab.",
+      "lang": "en"
+    },
+    "terminal.paneMove.unconfirmed": {
+      "text": "Orca couldn't confirm the pane move. Check your tabs before trying again.",
+      "lang": "en"
+    },
+    "terminal.paneMove.draftsUnavailable": {
+      "text": "This pane can only move once Orca has loaded saved chat drafts.",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.title": {
+      "text": "Mistral Vibe",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.description": {
+      "text": "Shows your monthly Vibe Code budget using the same sign-in as the vibe CLI.",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.docs": {
+      "text": "Vibe CLI docs",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.loading": {
+      "text": "Loading…",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.signedIn": {
+      "text": "Signed in",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.disabled": {
+      "text": "Usage tracking is off. Enable Mistral Vibe and its status bar item to see usage.",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.notSignedIn": {
+      "text": "Not signed in to Mistral Vibe",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.signInHint": {
+      "text": "Run vibe and sign in or set MISTRAL_API_KEY on the host, then refresh usage.",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.refresh": {
+      "text": "Refresh usage",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.monthlyTitle": {
+      "text": "Monthly budget used",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.resets": {
+      "text": "Resets {{when}}",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.searchTitle": {
+      "text": "Mistral Vibe Usage",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.searchDescription": {
+      "text": "Monthly Vibe Code budget from the vibe CLI sign-in or MISTRAL_API_KEY.",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.source.env": {
+      "text": "API key from MISTRAL_API_KEY",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.source.dotenv": {
+      "text": "API key from the Vibe .env file",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.source.keyring": {
+      "text": "API key saved by Vibe in the system keyring",
+      "lang": "en"
+    },
+    "accounts.mistralVibe.source.oidc": {
+      "text": "Vibe browser sign-in",
+      "lang": "en"
+    },
+    "wslMove.offline.driveProjectRefusal": {
+      "text": "This workspace is inside {{distro}}, which Orca no longer opens from Windows. Remove it from Orca (its files stay in {{distro}}), or open it from a WSL terminal.",
+      "lang": "en"
+    },
+    "wslMove.offline.hostRefusal": {
+      "text": "Orca on the host computer can't open this workspace while {{distro}} is offline there. Remove it from Orca on that computer.",
+      "lang": "en"
+    },
+    "wslMove.offline.workspaceTitle": {
+      "text": "Offline: inside {{distro}}",
+      "lang": "en"
+    },
+    "wslMove.offline.workspaceWhy": {
+      "text": "Orca no longer opens folders inside WSL from Windows. Remove it from Orca (its files stay in WSL), or open it from a WSL terminal.",
+      "lang": "en"
+    },
+    "wslDriveUnc.offline.projectSplitNamed": {
+      "text": "Orca can’t open this whole project at {{drivePath}}. It also holds {{paths}}, which Orca doesn’t open through {{distro}}. Remove what’s listed from Orca first to open the rest at {{drivePath}}, or remove this project. Your files stay where they are.",
+      "lang": "en"
+    },
+    "bots.chat.mentionUnreachable": {
+      "text": "Unreachable",
+      "lang": "en"
+    },
+    "bots.avatar.generate.tryAgain": {
+      "text": "Try again",
+      "lang": "en"
+    },
+    "bots.avatar.generate.discard": {
+      "text": "Discard",
+      "lang": "en"
+    },
+    "bots.avatar.generate.unsaved": {
+      "text": "New picture, not saved yet: {{description}}",
+      "lang": "en"
+    },
+    "bots.avatar.generate.readyFor": {
+      "text": "New picture ready for {{name}}",
+      "lang": "en"
+    },
+    "bots.avatar.generate.checking": {
+      "text": "Checking…",
+      "lang": "en"
+    },
+    "bots.options.manualSortSwitchDescription": {
+      "text": "Manual keeps bots where you drop them.",
+      "lang": "en"
+    },
+    "bots.items.search.label": {
+      "text": "Search items",
+      "lang": "en"
+    },
+    "bots.items.search.placeholder": {
+      "text": "Search items…",
+      "lang": "en"
+    },
+    "bots.items.search.noMatches": {
+      "text": "No items match “{{query}}”.",
+      "lang": "en"
+    },
+    "bots.items.commentWait.working": {
+      "text": "Working on this…",
+      "lang": "en"
+    },
+    "bots.items.commentWait.busy": {
+      "text": "Finishing something else…",
+      "lang": "en"
+    },
+    "bots.items.commentWait.compacting": {
+      "text": "Compacting the chat…",
+      "lang": "en"
+    },
+    "bots.items.commentWait.starting": {
+      "text": "Starting up…",
+      "lang": "en"
+    },
+    "bots.items.commentWait.attention": {
+      "text": "Waiting for you in the chat",
+      "lang": "en"
+    },
+    "bots.failures.groupRemoteCompact": {
+      "text": "{{name}} runs on {{host}}, so it can't be compacted from here.",
+      "lang": "en"
+    },
+    "bots.lark.whoCanAsk.hearAppsFeishu": {
+      "text": "To hear {{names}}, turn on “Receive mentions from other bots and users” in <permissions>Feishu permissions</permissions>",
+      "lang": "en"
+    },
+    "bots.lark.whoCanAsk.hearAppsLark": {
+      "text": "To hear {{names}}, turn on “Receive mentions from other bots and users” in <permissions>Lark permissions</permissions>",
+      "lang": "en"
+    },
+    "agentCliUpdate.defaultOn": {
+      "text": "Get the latest models sooner",
+      "lang": "en"
+    },
+    "agentCliUpdate.defaultOnBody": {
+      "text": "Orca installs agent updates where it can, or reminds you.",
+      "lang": "en"
+    },
+    "agentCliUpdate.gotIt": {
+      "text": "Got it",
+      "lang": "en"
+    },
+    "agentCliUpdate.turnOff": {
+      "text": "Turn off auto-update",
+      "lang": "en"
+    },
+    "agentCliUpdate.turnedOff": {
+      "text": "Auto-update is off",
+      "lang": "en"
+    },
+    "agentCliUpdate.turnedOffBody": {
+      "text": "You’ll still get update reminders.",
+      "lang": "en"
+    },
+    "agentCliUpdate.latestModel": {
+      "text": "Latest model",
+      "lang": "en"
+    },
+    "agentCliUpdate.newBadge": {
+      "text": "New",
+      "lang": "en"
+    },
+    "projectSetup.folderDoesNotExist": {
+      "text": "Folder does not exist: {{path}}. Choose an existing folder.",
+      "lang": "en"
+    },
+    "projectSetup.pathNotFolder": {
+      "text": "Path is not a folder: {{path}}. Choose a folder instead.",
+      "lang": "en"
+    },
+    "projectSetup.sourceIdentityUnconfirmed": {
+      "text": "Could not confirm the project identity on the source host.",
+      "lang": "en"
+    },
+    "projectSetup.folderInaccessible": {
+      "text": "Cannot access folder: {{path}}. Check its permissions and try again.",
+      "lang": "en"
+    },
+    "forms.commentLeadingWhitespace": {
+      "text": "Remove extra spaces or blank lines at the start of the comment.",
+      "lang": "en"
+    },
+    "forms.positiveInteger": {
+      "text": "Enter a whole number greater than zero.",
+      "lang": "en"
+    },
+    "threads.moveToDone": {
+      "text": "Move to Done",
+      "lang": "en"
+    },
+    "threads.finished": {
+      "text": "Agent finished",
+      "lang": "en"
+    },
+    "threads.finishedUnread": {
+      "text": "Agent finished · Unread",
+      "lang": "en"
+    },
+    "repoBaseRefPicker.wslDistroStopped": {
+      "text": "WSL distro '{{distro}}' is not running.",
+      "lang": "en"
+    },
+    "repoBaseRefPicker.startAndRetry": {
+      "text": "Start and retry",
+      "lang": "en"
+    },
+    "agentHooks.removeFailedTitle": {
+      "text": "Couldn’t remove CLI hooks for {{agent}}",
+      "lang": "en"
+    },
+    "agentHooks.removeFailedTitleCount": {
+      "text": "Couldn’t remove CLI hooks for {{n}} agents",
+      "lang": "en"
+    },
+    "agentHooks.tryAgain": {
+      "text": "Try again",
+      "lang": "en"
+    },
+    "agentHooks.copyPath": {
+      "text": "Copy path",
+      "lang": "en"
+    },
+    "agentHooks.copyPaths": {
+      "text": "Copy paths",
+      "lang": "en"
+    },
+    "agentHooks.liveStatusFailedTitle": {
+      "text": "Couldn’t turn on live status for {{agent}}",
+      "lang": "en"
+    },
+    "agentHooks.liveStatusFailedTitleCount": {
+      "text": "Couldn’t turn on live status for {{n}} agents",
+      "lang": "en"
+    },
+    "agentHooks.liveStatusFailedBody": {
+      "text": "Fix the syntax error in the <file>{{agent}} settings file</file>, then try again.",
+      "lang": "en"
+    },
+    "agentHooks.liveStatusFailedBodyMany": {
+      "text": "Fix the syntax errors in their <file>settings files</file>, then try again.",
+      "lang": "en"
+    },
+    "agentHooks.failedPermission": {
+      "text": "Orca doesn’t have permission to change the <file>{{agent}} settings file</file>.",
+      "lang": "en"
+    },
+    "agentHooks.failedPermissionMany": {
+      "text": "Orca doesn’t have permission to change their <file>settings files</file>.",
+      "lang": "en"
+    },
+    "agentHooks.failedRead": {
+      "text": "Orca couldn’t read the <file>{{agent}} settings file</file>.",
+      "lang": "en"
+    },
+    "agentHooks.failedReadMany": {
+      "text": "Orca couldn’t read their <file>settings files</file>.",
+      "lang": "en"
+    },
+    "agentHooks.failedDiskFull": {
+      "text": "Your disk is full.",
+      "lang": "en"
+    },
+    "agentHooks.failedNotFound": {
+      "text": "Orca couldn’t find {{agent}} on this computer.",
+      "lang": "en"
+    },
+    "agentHooks.failedVersion": {
+      "text": "This {{agent}} version doesn’t support live status.",
+      "lang": "en"
+    },
+    "agentHooks.failedSave": {
+      "text": "Orca couldn’t save your settings.",
+      "lang": "en"
+    },
+    "agentHooks.noticeTitle": {
+      "text": "Live agent status is on",
+      "lang": "en"
+    },
+    "agentHooks.noticeBody": {
+      "text": "Orca set up CLI hooks so you can see when agents are working, waiting for your input, or done.",
+      "lang": "en"
+    },
+    "agentHooks.noticeSettingsLink": {
+      "text": "Settings › Agents",
+      "lang": "en"
+    },
+    "agentHooks.turnOff": {
+      "text": "Turn off",
+      "lang": "en"
+    },
+    "agentHooks.gotIt": {
+      "text": "Got it",
       "lang": "en"
     }
   }

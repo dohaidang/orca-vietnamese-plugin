@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.6.0 — 2026-12-25
+
+- Update the translation baseline and minimum supported Orca version to 1.4.321.
+- Add Vietnamese text for customizable sidebar sections, Mistral Vibe usage, native-chat goals and context details, mobile phone management, live agent status, source control, WSL, workspace, and terminal-pane improvements.
+- Expand the validated inventory to 26,244 translation keys.
+- Add 198 current keys, remove 83 obsolete or protected keys, and refresh 19 changed source entries.
+- Remove the newly protected MCP server status string so Orca can always show its own security copy.
+- Preserve placeholders, commands, URLs, inline code, product names, and reviewed terminology across the refreshed catalog.
+
 ## 1.5.0 — 2026-12-20
 
 - Update the translation baseline and minimum supported Orca version to 1.4.316.

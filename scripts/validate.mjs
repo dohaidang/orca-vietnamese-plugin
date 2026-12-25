@@ -6,7 +6,7 @@ import { createRequire } from 'node:module';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
 const manifest = read('orca-plugin.json');
-const reference = read('reference/orca-1.4.316.json');
+const reference = read('reference/orca-1.4.321.json');
 const catalog = read('locales/vi-VN.json');
 const reviewed = read('scripts/reviewed-translations.json');
 const sourceReviewed = read('scripts/reviewed-source-translations.json');
@@ -49,7 +49,7 @@ for (const key of Object.keys(translated)) if (!reference.entries[key]) errors.p
 for (const [key, value] of Object.entries(reviewed)) if (translated[key] !== value) errors.push(`Reviewed translation changed: ${key}`);
 if (manifest.id !== 'vietnamese' || manifest.execution !== 'data') errors.push('Unexpected plugin identity or execution mode');
 if (manifest.publisher !== undefined) errors.push('Remove deprecated publisher field');
-if (manifest.engines?.orca !== '>=1.4.316') errors.push('Engine requirement must match catalog baseline');
+if (manifest.engines?.orca !== '>=1.4.321') errors.push('Engine requirement must match catalog baseline');
 if (manifest.contributes?.languagePacks?.[0]?.path !== 'locales/vi-VN.json') errors.push('Invalid language pack path');
 
 // Optionally use the installed Orca policy without requiring Orca on CI or other platforms.
