@@ -21,7 +21,7 @@ In Orca, open **Settings → Plugins → Add plugin → From a Git URL** and ent
 
 ## Coverage
 
-Version 1.6.0 updates the language pack to the Orca 1.4.321 reference inventory, including customizable sidebar sections, Mistral Vibe usage, native-chat goal and context details, mobile phone management, live agent status, source control, WSL, workspace, and terminal-pane improvements. Commands, URLs, technical names, and interpolation variables are preserved.
+Version 1.6.1 uses the Orca 1.4.321 reference inventory and shortens the Activity Inbox empty-state detail to remain compatible with the newer source text used by Orca's catalog indexer. It includes customizable sidebar sections, Mistral Vibe usage, native-chat goal and context details, mobile phone management, live agent status, source control, WSL, workspace, and terminal-pane improvements. Commands, URLs, technical names, and interpolation variables are preserved.
 
 The inventory contains 26,244 translation keys. Compared with version 1.5.0, 198 keys were added, 83 obsolete or newly protected keys were removed, and 19 source entries were refreshed. Product names, commands, file paths, and other technical literals intentionally remain unchanged.
 

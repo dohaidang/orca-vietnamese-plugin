@@ -1,4 +1,5 @@
 {
+  "activityInbox.caughtUpDetail": "Tác nhân chờ bạn, nhiệm vụ từ bot và công việc đã xong hiện ở đây. Tác nhân đang chạy vẫn ở thẻ không gian làm việc.",
   "components.native-chat.sideChat.argumentHint": "<question>",
   "bots.webhooks.where.exists": "tồn tại",
   "bots.groups.mentionedCount": "Đã nhắc đến {{count}}",

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.1 — 2026-12-28
+
+- Shorten the Vietnamese Activity Inbox empty-state detail to satisfy the 128-character limit derived from Orca's newer English source text.
+- Lock the corrected translation in validation so future catalog refreshes cannot restore the overlong wording.
+
 ## 1.6.0 — 2026-12-25
 
 - Update the translation baseline and minimum supported Orca version to 1.4.321.

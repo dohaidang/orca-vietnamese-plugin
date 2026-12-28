@@ -415,7 +415,7 @@
     "accessContextExpires": "Yêu cầu truy cập · {{source}} · Hết hạn sau {{left}}",
     "accessRequest": "{{name}} đã yêu cầu quyền truy cập",
     "caughtUp": "Bạn đã xử lý hết",
-    "caughtUpDetail": "Các tác nhân đang chờ bạn, bot có nhiệm vụ dành cho bạn và công việc đã hoàn tất sẽ xuất hiện tại đây. Tác nhân đang chạy vẫn nằm trên thẻ không gian làm việc của chúng.",
+    "caughtUpDetail": "Tác nhân chờ bạn, nhiệm vụ từ bot và công việc đã xong hiện ở đây. Tác nhân đang chạy vẫn ở thẻ không gian làm việc.",
     "clear": "Thông thoáng",
     "clearFilters": "Xóa bộ lọc",
     "clearSearch": "Xóa tìm kiếm",
